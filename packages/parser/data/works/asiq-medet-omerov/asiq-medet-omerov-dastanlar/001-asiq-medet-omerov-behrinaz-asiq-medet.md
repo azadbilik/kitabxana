@@ -156,7 +156,7 @@ Ho yolların qurvanıyam,
 Dağıstan deyif gedirəm.
 
 Aşıx Mədət gəlif coşa,
-Sözü vardır dağadaşa.
+Sözü vardır dağa-daşa.
 Valehəm bir qələm qaşa,
 Dağıstan deyif gedirəm.
 
@@ -287,7 +287,7 @@ Siz qalmısız yenə cavan, dağlarım.
 Mədətin keşmişin karvanı sizsiz,
 Könlümün qaragöz ceyranı sizsiz,
 Dərdimin loğmanı, dərmanı sizsiz,
-Üstünü almasın duman dağlarım.
+Üstünü almasın duman dağların.
 
 Bu sözü eşidən Bəhrinaz gülümsiyif didi:
 
@@ -324,12 +324,12 @@ Bu dağlarda ilk açılan laləsən,
 Yaradannan səni qismət olasan,
 Bu gördüyün sənətkara, Bəhrinaz.
 
-Görüşə bilmişıx şükür, üzüzə,
+Görüşə bilmişıx şükür, üz-üzə,
 Necə də yaraşır şirin söz-sözə.
 Qələm qaş altınnan baxax göz-gözə,
 Mədət haqq payıdır yara, Bəhrinaz.
 
-Aşıx Mədətin bu qoşmasını duyuf-eşidən Bəhrinaz aşiqə mayildi. Elə bil aylar-illər həsrətlə aşiqinin yolunu gözləyirmiş. Beləlıxla, Aşıx Mədətlə Bəhrinazın aşiqanə meyli birbirinə bağlandı. Bəhrinaz hər kərə verəcəyi suallara Aşıx Mədətdən cavablar istədi.
+Aşıx Mədətin bu qoşmasını duyuf-eşidən Bəhrinaz aşiqə mayildi. Elə bil aylar-illər həsrətlə aşiqinin yolunu gözləyirmiş. Beləlıxla, Aşıx Mədətlə Bəhrinazın aşiqanə meyli bir-birinə bağlandı. Bəhrinaz hər kərə verəcəyi suallara Aşıx Mədətdən cavablar istədi.
 
 **Bəhrinaz:**
 
@@ -452,7 +452,7 @@ Ağlayası vaxtın döyül.
 
 Aşıq Mədətin axıtdığı göz yaşını görəndə hər iki bacı soruşdu:
 
-– Ey aşıx, görəsən, xəyalından nələr gəlif keşdi, sən belə birdənbirə ağladın?
+– Ey aşıx, görəsən, xəyalından nələr gəlif keşdi, sən belə birdən-birə ağladın?
 
 Aşıx Mədət cavaf olarax belə didi:
 
@@ -485,11 +485,11 @@ Aşıq Mədət didi:
 
 – Baba, hələ tezdir. Ho haxda fikirləşərəm.
 
-Ertəsi gün Zahidxan baba birdənbirə elə bil cavanlaşdı. Aşıx Mədətə didi:
+Ertəsi gün Zahidxan baba birdən-birə elə bil cavanlaşdı. Aşıx Mədətə didi:
 
 – Oğul, sənin ho şirin suyun, gülər üzlü baxışların mənə cavanlıx gətirdi. Qoluma güc, ayaxlarıma taqət verdi. Bu gün mən səninlə gəzintiyə çıxmax istiyirəm. Sazını da götür, ab-havalı o yamacları, dağ döşünü gəzax, həz alax.
 
-Aşıx Mədət Zahidxan baba ilə gəzintiyə çıxdı. Quşların cəhcəhi adamı heyrətə salırdı. Quşlar oxuduxca Aşıx Mədət eşqə gəlif pərvanə kimi şirin-şirin süzürdü. Gözləri hər yeri axtarırdı. Honda Zahidxan baba didi:
+Aşıx Mədət Zahidxan baba ilə gəzintiyə çıxdı. Quşların cəh-cəhi adamı heyrətə salırdı. Quşlar oxuduxca Aşıx Mədət eşqə gəlif pərvanə kimi şirin-şirin süzürdü. Gözləri hər yeri axtarırdı. Honda Zahidxan baba didi:
 
 – Oğul, bax gör, bir cüt qız xəylağı bu tərəfə doğru gəliy, bilmirəm o kimlərdir.
 
@@ -751,7 +751,7 @@ Aşıx Mədət sözlə ətraflı Bəhrinazı başa salmağa başdadı:
 
 Dünya əfsanə, xəyaldır,
 Gələn gedər, bir də gəlməz.
-Hərənin azçox ömrü var,
+Hərənin az-çox ömrü var,
 Gələn gedər, bir də gəlməz.
 Hər gələnin yaz, qışı,
 Öz bəxtimin naxışı var.
@@ -800,7 +800,7 @@ Aşıx Mədət didi:
 
 Zahidxan baba olan yerdə nə siz, nə mən başqa xəyallara getmax lazım döyül. Kaş pis günlərimiz qoy belə keşsin, tale yazana min şükür!
 
-Aşıx Mədət Bəhrinazı dağlar gözəli və dağlar gəlini adlandırdı. Bəhrinazın dərya kamalı, taleyin qismətinə görə, Mədət kimi sənətkara nəsif olutdı. Getgedə Bəhrinazla Aşıx Mədətin ömür həyatı öz işinə və öz yolu ilə məcrasına düşutdu. Aşıx Mədət o qədər yumşax, mülayim, sözü şirin, suyu şirin, yaralı, qəmli həyat sürmüşdü ki, pərvanə kimi eşq oduna yanmaxdan bəlkə də, dəridən-qabıxdan çıxmışdı. Aşıx Mədət oba-elləri pul qazanmağa yox, ağrılı-acılı dərdlərini gəzdiyi yerlərin insanları ilə tən bölüşməyə gəzərdi. El sənətkarı, Aşıx Mədətin Dağıstanda tanımadığı-görmədığı yerlər yoxuydu. Aşıx Mədət bir gün, Hirək kəndində səfərdə oldu. Ağır məclislər keçirdi. Düz bir ay horanın xalqı Aşıx Mədəti göz bəbəyi kimi sevif, qoruyuf saxladı. Bir aydan sora Mədət kəndin adamları ilə görüşüf, halallaşıf, Meşleşə yola düşdü. Görənlər yaxınlaşıf ədəf-ərkanla Aşıx Mədətlə görüşüf hal-əhvalı ilə maraqlanıf tanış oldular. Həmin günün axşamı Abdal adlı yarı yaşlı bir adam Aşıx Mədəti öyünə qonax etdi. Eşidif, görən-bilən gecə Abdalın öyünə yığıldılar. Yiyif-içif başdadıx əsas məqsədə – çalıf-oxumağa. Abdal kişinin baxışlarından özünə məxsus söz tələf etdığını o sat anladım. Zili-zil, bəmi-bəm eyliyif aldı Aşıx Mədət sazını görax, Abdalı necə qarşıladı. Biz diyax, eşidənlər sağ olsun.
+Aşıx Mədət Bəhrinazı dağlar gözəli və dağlar gəlini adlandırdı. Bəhrinazın dərya kamalı, taleyin qismətinə görə, Mədət kimi sənətkara nəsif olutdı. Get-gedə Bəhrinazla Aşıx Mədətin ömür həyatı öz işinə və öz yolu ilə məcrasına düşutdu. Aşıx Mədət o qədər yumşax, mülayim, sözü şirin, suyu şirin, yaralı, qəmli həyat sürmüşdü ki, pərvanə kimi eşq oduna yanmaxdan bəlkə də, dəridən-qabıxdan çıxmışdı. Aşıx Mədət oba-elləri pul qazanmağa yox, ağrılı-acılı dərdlərini gəzdiyi yerlərin insanları ilə tən bölüşməyə gəzərdi. El sənətkarı, Aşıx Mədətin Dağıstanda tanımadığı-görmədığı yerlər yoxuydu. Aşıx Mədət bir gün, Hirək kəndində səfərdə oldu. Ağır məclislər keçirdi. Düz bir ay horanın xalqı Aşıx Mədəti göz bəbəyi kimi sevif, qoruyuf saxladı. Bir aydan sora Mədət kəndin adamları ilə görüşüf, halallaşıf, Meşleşə yola düşdü. Görənlər yaxınlaşıf ədəf-ərkanla Aşıx Mədətlə görüşüf hal-əhvalı ilə maraqlanıf tanış oldular. Həmin günün axşamı Abdal adlı yarı yaşlı bir adam Aşıx Mədəti öyünə qonax etdi. Eşidif, görən-bilən gecə Abdalın öyünə yığıldılar. Yiyif-içif başdadıx əsas məqsədə – çalıf-oxumağa. Abdal kişinin baxışlarından özünə məxsus söz tələf etdığını o sat anladım. Zili-zil, bəmi-bəm eyliyif aldı Aşıx Mədət sazını görax, Abdalı necə qarşıladı. Biz diyax, eşidənlər sağ olsun.
 
 Öyün abad olsun, ay Abdal əmi,
 Tanrı qonağıyam bu gecə sənə.
@@ -843,7 +843,7 @@ Yazdığını halalca yaz.
 Yaradanın əlindədir,
 Ömrün hər anı, könül.
 
-Gecəgündüz nalə çəkir,
+Gecə-gündüz nalə çəkir,
 Fikirə-xəyala dalıf.
 Gəl bu qədər çalxalama,
 Dərin bu ümmanı, könül.
@@ -911,7 +911,7 @@ Qocalana qarı gərax.
 Aşıx Mədət, hak sözünə
 Xına alıf yaxan döyül.
 Qotur basan keçi kimi
-Dağadaşa çıxan döyül.
+Dağa-daşa çıxan döyül.
 Həcv diyif, el-aləmin
 Ürəyini sıxan döyül.
 Qocalan ana-ataya
@@ -973,7 +973,7 @@ Görünməz şairlər oylağında sar.
 Aşıx Mədət adlı sənətkarın var,
 Elinlə fəxr elə, gül, Varxiyanım.
 
-Dağıstan xalqı Aşıx Mədətə uğurlar arzulayıf Dindiyə yola saldılar. Üş aylıx səfərdən qayıdıf gələndən sora Bəhrinaz öz aşiqini heş yana buraxmadı. Aşıx Mədətlə Bəhrinaz eşq pərvanəsi kimi birbirinin başına dolandılar. Birbirinin yaxasına qondular. Səmimi mehribanlıx şəraitində, birbirinə can diyif, can eşitdilər. Aşıx Mədət vətənində olduğu kimi, öz xeyirxahlığını oranın insanlarına göstərdi. Aşıx Mədət yalnız aşıx deyildi. Həm də mahir sənətkar idi, tikinti, quru-culux, abadlıx işlərinə möhkəm bağlı olutdu. Aşıx Mədət 70-ci illərdə Kür çayı sahili boyu Mingəçevir şəhərinin tikinti-quraşdırma işlərində fəal çalışan sənətkarlardan biri olutdu. Ho zaman Aşıx Mədət Az-qresə, öz sazı-sözü ilə müxəmməsdə söz də diyitdı.
+Dağıstan xalqı Aşıx Mədətə uğurlar arzulayıf Dindiyə yola saldılar. Üş aylıx səfərdən qayıdıf gələndən sora Bəhrinaz öz aşiqini heş yana buraxmadı. Aşıx Mədətlə Bəhrinaz eşq pərvanəsi kimi bir-birinin başına dolandılar. Birbirinin yaxasına qondular. Səmimi mehribanlıx şəraitində, bir-birinə can diyif, can eşitdilər. Aşıx Mədət vətənində olduğu kimi, öz xeyirxahlığını oranın insanlarına göstərdi. Aşıx Mədət yalnız aşıx deyildi. Həm də mahir sənətkar idi, tikinti, quru-culux, abadlıx işlərinə möhkəm bağlı olutdu. Aşıx Mədət 70-ci illərdə Kür çayı sahili boyu Mingəçevir şəhərinin tikinti-quraşdırma işlərində fəal çalışan sənətkarlardan biri olutdu. Ho zaman Aşıx Mədət Az-qresə, öz sazı-sözü ilə müxəmməsdə söz də diyitdı.
 
 **Mingəçevir**
 
@@ -1008,7 +1008,7 @@ Hər il sənə dönə-dönə.
 Gənc nəslin hünərilə
 Bürünmüsən yaşıl dona.
 Aləm dolanır hüsnünü
-Başdanbaşa, Mingəçevir.
+Başdan-başa, Mingəçevir.
 
 Aşıx Mədət bacarıqlı sənətkar olmaxla bərabər, həm də fitri istedadına görə, xalqının ən nəciv, xeyirxah insanı, el şairi olutdu. Yarı yaşlarında isə Dağıstan səfərinə bağlıyıtdı. El sənətkarının ömür, həyat yolu enişli, yoxuşlu, keşməkeşli cəngəlli olutdu. Aşıx Mədətin sorakı həyatı, sərin və mülayim, həm də istədığın kimi, Bəhrinazla xoş keşmişdi. Bəhrinazla Aşıx Mədətin dəstanı da belə yaranmışdı. Aşıx Mədət ömür boyu çəkdiyi qəmü-möhkəm yükünü Bəhrinazla bölüşdürütdü. Bəhrinaz aşiqin ikinci və son çırağı olutdu. Bir günü səhər tezdən, Bəhrinaz qavağıma yimağı gətirif qoydu didi, bismillah elə başlayax nahara. Yiyif-içax qutardıx. Sazı alıf Bəhrinaz üçün səhər havasını çaldım. Həm də honun könlünü aldım. Bir neçə qatar söz didim.
 
@@ -1251,7 +1251,7 @@ Aşıx Mədət başına gələn əhvalatı holara danışdı.
 
 Zahidxan baba didi:
 
-– Özünü sıxma, oğul, sən aşıxsan, gərax sən məndən yaxşı biləsən, hər kəndin, hər yerin biriki ağlı kəmi, dəlisi olmalıdı. Sən elə sarsax sərxoşların tayı döyülsən. Bu kəndin gül-məcələri-atmacalarıdı, hoları yaxşı tanıyısan.
+– Özünü sıxma, oğul, sən aşıxsan, gərax sən məndən yaxşı biləsən, hər kəndin, hər yerin bir-iki ağlı kəmi, dəlisi olmalıdı. Sən elə sarsax sərxoşların tayı döyülsən. Bu kəndin gülməcələri-atmacalarıdı, hoları yaxşı tanıyısan.
 
 Bir günü Bəhrinazla Şəhrinaz Zahidxan babaya xahiş edif didilər:
 
@@ -1346,7 +1346,7 @@ Eşidənlər yanar sızlar.
 Dümbəh dağın səni gözlər,
 Biz gedax, Leyla bulağı.
 
-Aşıx Mədət, Zahidxan baba, Bəhrinaz ilə Şəhrinaz bayram əhvaliruhiyyəsi ilə gəlif yetmişdilər. Bəli, mənim əzizlərim, Zakatala rayonunun Varxiyan kəndində 1934-cü ildə dünyaya göz açmış el aşığı Mədət sənət aləmində 73 yaşına baxmayarax, böyük ömür yolu keşmişdir. Mədəti gümrah və cavan saxlayan sazı-sözü və ilham aldığı, Atlas donlu gəlinə bənzəyən sehirli, sirli-sözlü dağları olutdu. Aşıx Mədət, sıra ilə birbirlərinə qovuşuf, bir-birlərinin arxasınca şahmat sayağı düzülüşünü görüf o sirlərin mənasını anlayıtdı. Və vaxtaşırı dağlarla söhbət edıtdı. Heş kimlə danışmıyan dilsiz, lal ho dağlar Mədət ilə həm dil açıf danışıtdı, həm də sir-sözlərini də açıf diyıtdı. Mədət dağlar ilə həm yoldaş, həm də sirdaşdır. Dağlar Aşıx Mədətin halını soruşanda Mədət holara gileyləndi. Cavabında görax nə didi:
+Aşıx Mədət, Zahidxan baba, Bəhrinaz ilə Şəhrinaz bayram əhvali-ruhiyyəsi ilə gəlif yetmişdilər. Bəli, mənim əzizlərim, Zakatala rayonunun Varxiyan kəndində 1934-cü ildə dünyaya göz açmış el aşığı Mədət sənət aləmində 73 yaşına baxmayarax, böyük ömür yolu keşmişdir. Mədəti gümrah və cavan saxlayan sazı-sözü və ilham aldığı, Atlas donlu gəlinə bənzəyən sehirli, sirli-sözlü dağları olutdu. Aşıx Mədət, sıra ilə bir-birlərinə qovuşuf, bir-birlərinin arxasınca şahmat sayağı düzülüşünü görüf o sirlərin mənasını anlayıtdı. Və vaxtaşırı dağlarla söhbət edıtdı. Heş kimlə danışmıyan dilsiz, lal ho dağlar Mədət ilə həm dil açıf danışıtdı, həm də sir-sözlərini də açıf diyıtdı. Mədət dağlar ilə həm yoldaş, həm də sirdaşdır. Dağlar Aşıx Mədətin halını soruşanda Mədət holara gileyləndi. Cavabında görax nə didi:
 
 **Dağlar**
 

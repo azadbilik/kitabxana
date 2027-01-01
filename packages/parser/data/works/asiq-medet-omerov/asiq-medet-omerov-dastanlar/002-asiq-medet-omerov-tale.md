@@ -44,7 +44,7 @@ Aşıx Mədət Ramazan oğlu Ömərov Azərbaycanın ən səfalı, hər tərəfi
 
 Doğrudan da, zaman gəldi yetdi, yaşım tamam olanda anam sazı mağa verdi. Dayımın didıxları hamısı doğru oldu. Babam ilə dayımın sənətlərini özümə tabe etdim. Dayımın əlyazmasını və ya söz kitabımı ma qismət olmadı. Ancax mənə qalan hədiyyəsi honun bir sazı oldu. Dayım bir daha geri qayıtmadı. Mən I sinfə qədəm qoyduğum zaman sazı yaxşı çalsam da yazıf-yarada bilmirdim. Birinci sinfi əla bitirif II sinfə daxil olanda artıx 36 hərfi (əlifbanı) biləndən sora, yazıf-yaratmağa başdadım. Amma VII sinfə qədər oxuduğum məktəbin müəllimləri və ya tələbələri, mənim gizli fitri istedadımdan xəvəri yox idi. Necə oldusa bu sirr açıldı. Ho gündən məni məktəbin dərnəyinə yazdılar. Hondan sora mən şənlıx bayramlarında, istərsə döylət bayramlarında fəal iştirak etməyə başdadım. Ho vaxdan məni kəndlər, obalar, ellər tanıdı. Böyuxdan kiçiyə qədər daha mənə hər yerdə Aşıx Mədət diyərax adımı çağırıydılar.
 
-1952-də öz doğma kəndimdə orta təhsilimi bitirdıxdan sora ali məktəflərə oxumağa getməyə şərayitim olmadı. Tale elə gətirdi ki, məndə texnikaya həvəs oyandı. Ordudan qayıtdıxdan sora, öz xahişimlə Mingəçevir 1 №-li mexanizasiya məktəbinə daxil oldum. Horanı əla qiymətlə bitirif, diplomumu alıf qayıtdım. Zakatala MTS-nın nəzdində traktorçu işlədim. 1960-cı illərdə MTS-ları ixtisar olundu. Texnikalar keşdi kolxoz və sovxozların nəzdinə. Mən ho günlərdən öz yerimizdə Kalinin adına kolxozun baş traktorist vəzifəsində gecəmi gündüzümə qatıf fəal işdədim. Neçə dəfələrlə idarə heyəti məni mükafatlandırıflar. İşləməyimlə bərabər, tarla düşərgələrində, məhsul bayramlarında xalqımla birlıxda şənlıx məclisləri keçirmişəm. 30 il fasiləsiz işlədıxdan sora, gecələr yuxusuzluğa davam gətirə bilmıyif öz ərizəmlə texnikadan aralanmışam. Hondan sora tikinti-quraşdırma işlərində işləmişəm. Halhazırda da işdiyirəm. Ho vaxtdan, Tale mənim yoldaşım, və sirdaşım olutdı. Honun qavağında naşükür deyiləm. Tale və Aşıx Mədətin dəstanı, dostluğuna, sirdaşlığına, insanlar arasında sadə və yumşax, səbrli olmağına görə yaranmışdı. Bir gün taleylə deyişdim.
+1952-də öz doğma kəndimdə orta təhsilimi bitirdıxdan sora ali məktəflərə oxumağa getməyə şərayitim olmadı. Tale elə gətirdi ki, məndə texnikaya həvəs oyandı. Ordudan qayıtdıxdan sora, öz xahişimlə Mingəçevir 1 №-li mexanizasiya məktəbinə daxil oldum. Horanı əla qiymətlə bitirif, diplomumu alıf qayıtdım. Zakatala MTS-nın nəzdində traktorçu işlədim. 1960-cı illərdə MTS-ları ixtisar olundu. Texnikalar keşdi kolxoz və sovxozların nəzdinə. Mən ho günlərdən öz yerimizdə Kalinin adına kolxozun baş traktorist vəzifəsində gecəmi gündüzümə qatıf fəal işdədim. Neçə dəfələrlə idarə heyəti məni mükafatlandırıflar. İşləməyimlə bərabər, tarla düşərgələrində, məhsul bayramlarında xalqımla birlıxda şənlıx məclisləri keçirmişəm. 30 il fasiləsiz işlədıxdan sora, gecələr yuxusuzluğa davam gətirə bilmıyif öz ərizəmlə texnikadan aralanmışam. Hondan sora tikinti-quraşdırma işlərində işləmişəm. Hal-hazırda da işdiyirəm. Ho vaxtdan, Tale mənim yoldaşım, və sirdaşım olutdı. Honun qavağında naşükür deyiləm. Tale və Aşıx Mədətin dəstanı, dostluğuna, sirdaşlığına, insanlar arasında sadə və yumşax, səbrli olmağına görə yaranmışdı. Bir gün taleylə deyişdim.
 
 **Tale:**
 
@@ -88,7 +88,7 @@ Ziyan çəkər mənə dəyən.
 Kafirdi səndən inciyən,
 Tale, səndən incimərəm.
 
-Aşıx Mədət taleyin hökmü ilə çox enişli-yoxuşlu yollarla qabaxşamış, dəryadakı balıx kimi ho yolları gəzif, üzüf keçə bilmişdi. Taleyim elə gətirdi ki, 1974-cü ildə bir nadanla üzüzə, əlbəyaxa oluf savaşmağa məcbur oldum. Nəhayət, mən yox, günahkar özü şikayətçi olmağına görə hər ikimizi məhkəmə çağırdı. Mən bu qara ləkədən təmizlənmax üçün barışıx ərizəsini orqana təqdim etdim, ərizəm qəbul olundu. Həmin ərizədən birini də günahkardan tələb etdilər. Ho didi:
+Aşıx Mədət taleyin hökmü ilə çox enişli-yoxuşlu yollarla qabaxşamış, dəryadakı balıx kimi ho yolları gəzif, üzüf keçə bilmişdi. Taleyim elə gətirdi ki, 1974-cü ildə bir nadanla üz-üzə, əlbəyaxa oluf savaşmağa məcbur oldum. Nəhayət, mən yox, günahkar özü şikayətçi olmağına görə hər ikimizi məhkəmə çağırdı. Mən bu qara ləkədən təmizlənmax üçün barışıx ərizəsini orqana təqdim etdim, ərizəm qəbul olundu. Həmin ərizədən birini də günahkardan tələb etdilər. Ho didi:
 
 Ölümə hazıram, bağışlamağa yox.
 
@@ -183,7 +183,7 @@ Hər il sənə dönə-dönə
 Nəsillərin əli ilə
 Bürünmüsən yaşıl dona.
 Aləm dolanır hüsnünü
-Başdanbaşa, Mingəçevir.
+Başdan-başa, Mingəçevir.
 
 Taleyin mənə böyüh xidmətləri olutdu. Ömür yollarının axtarışlarında tale mənə misli bərabəri olmayan kömaxlığını elıtdı. 2000-ci ildə kəndimin qüdrətli sənətkarı olan varxiyanlı Aşıq Məhəmmədin yubileyində iştirak etməyi də mənə Tale nəsif editdı. Kəpənəkçi Şabanov Qurban müəllimin və Göyəm kəndinin alimi Haşım müəllimin ho işdə böyüh xidmətləri olutdu.
 
@@ -215,7 +215,7 @@ Soy-kökümüz türk qardaşları gördüm.
 
 Türk, Azərbaycan birgə dil aşdı,
 Yurdumuzun bağça-bağı gül aşdı.
-İki qardaş birbirinə yol aşdı,
+İki qardaş bir-birinə yol aşdı,
 Soy-kökümüz türk qardaşları gördüm.
 
 Anadan olandan nəğməkaram mən,
@@ -233,7 +233,7 @@ Xəzinə var torpağımda-daşımda.
 Mədətəm, çox şadam mən bu yaşımda,
 Soy-kökümüz türk qardaşları gördüm.
 
-Əziz oxucularım, “Gördüm” rədifli qoşmamda öz arzularıma çatdım, diyə bilərəm. Tale ki, nə qədər mənimlə dostdu-qardaşdı. Bu dəstan ikimizin sinəsindən zümzüməylə axan, Böyük Kafkazın sıra dağlarının çaylarıdır. Bu çayların hər damlası Aşıx Mədədin inci xəzinəsidi. Xəzinəm və incilərim də əbədi xalqım üçündü. Atalar diyif, elsiz-obasız sənətkar yaşamaz və sənətkarsız el sənətkarla el birbirinə bağlıdır. Sənətkarı el yetişdiriy, honu el ucaldır. Budur ho haqda sözüm.
+Əziz oxucularım, “Gördüm” rədifli qoşmamda öz arzularıma çatdım, diyə bilərəm. Tale ki, nə qədər mənimlə dostdu-qardaşdı. Bu dəstan ikimizin sinəsindən zümzüməylə axan, Böyük Kafkazın sıra dağlarının çaylarıdır. Bu çayların hər damlası Aşıx Mədədin inci xəzinəsidi. Xəzinəm və incilərim də əbədi xalqım üçündü. Atalar diyif, elsiz-obasız sənətkar yaşamaz və sənətkarsız el sənətkarla el bir-birinə bağlıdır. Sənətkarı el yetişdiriy, honu el ucaldır. Budur ho haqda sözüm.
 
 **Eldir**
 
@@ -252,9 +252,9 @@ Səyyah tək ayağın çatar hər yana.
 Dağda oluf, haray etsən arana,
 Səsinə səs verif çatası eldir.
 
-Sənətkar bu qoşma ilə elləri-obaları birbirinə bağlı olmağa, vaxtında yuxudan oyanmağa çağırıy. Aşıx Mədət təkcə cahanın ellərin yox, təbiətin də aşiqidir. Təbiətin istər yaşıl ağacları, istərsə, təbiətə gözəllıx verən heyvanlar aləmi həmişə Aşıx Mədətin diqqət mərkəzindədi.
+Sənətkar bu qoşma ilə elləri-obaları bir-birinə bağlı olmağa, vaxtında yuxudan oyanmağa çağırıy. Aşıx Mədət təkcə cahanın ellərin yox, təbiətin də aşiqidir. Təbiətin istər yaşıl ağacları, istərsə, təbiətə gözəllıx verən heyvanlar aləmi həmişə Aşıx Mədətin diqqət mərkəzindədi.
 
-Aşıx Mədətin qəlbində, çarası olmayan saysızhesabsız özünün də, dərdləri vardır. 1989-1990-cı illər Ana vətənin iyirmi faiz torpaxlarını itirməklə bərabər, torpağı-xalqı uğrunda duşmanla üzüzə vuruşmalarda oğullar və torpax itirmişdi. Ho günlərin ağrı-acısı yaddaşlara ürəhlərə talenin hökmü ilə öz əlimlə, qələmimlə yazılıf.
+Aşıx Mədətin qəlbində, çarası olmayan saysız-hesabsız özünün də, dərdləri vardır. 1989-1990-cı illər Ana vətənin iyirmi faiz torpaxlarını itirməklə bərabər, torpağı-xalqı uğrunda duşmanla üz-üzə vuruşmalarda oğullar və torpax itirmişdi. Ho günlərin ağrı-acısı yaddaşlara ürəhlərə talenin hökmü ilə öz əlimlə, qələmimlə yazılıf.
 
 **Geyinifdi**
 

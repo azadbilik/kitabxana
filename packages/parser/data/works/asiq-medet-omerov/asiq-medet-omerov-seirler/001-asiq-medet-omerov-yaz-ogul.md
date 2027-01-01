@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: QOSMA
 order: 1
-sourceNote: '«Zaqatala folklor örnəkləri» I (toplayıb tərtib edən Z. Mənsimova; Bakı, Sabah, 2017), s. 202: https://folklor.az/uploads/library/files/Zaqatala-folklor-ornekleri1768309346.pdf#page=202'
+sourceNote: '«Zaqatala folklor örnəkləri» I (toplayıb tərtib edən Z. Mənsimova; Bakı, Sabah, 2017), s. 202–203: https://folklor.az/uploads/library/files/Zaqatala-folklor-ornekleri1768309346.pdf#page=202'
 status: DRAFT
 ---
 Gözüm görmür, əlim tutmur qələmi,

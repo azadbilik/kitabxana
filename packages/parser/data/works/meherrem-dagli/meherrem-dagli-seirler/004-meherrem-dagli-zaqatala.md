@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: GERAYLI
 order: 4
-sourceNote: '«Zaqatala folklor örnəkləri» I (toplayıb tərtib edən Z. Mənsimova; Bakı, Sabah, 2017), s. 267: https://folklor.az/uploads/library/files/Zaqatala-folklor-ornekleri1768309346.pdf#page=267'
+sourceNote: '«Zaqatala folklor örnəkləri» I (toplayıb tərtib edən Z. Mənsimova; Bakı, Sabah, 2017), s. 267–268: https://folklor.az/uploads/library/files/Zaqatala-folklor-ornekleri1768309346.pdf#page=267'
 status: DRAFT
 ---
 Şən harayı

@@ -9,7 +9,7 @@ scriptDirection: LTR
 genre: POEM
 form: QOSMA
 order: 19
-sourceNote: '«Zaqatala folklor örnəkləri» I (toplayıb tərtib edən Z. Mənsimova; Bakı, Sabah, 2017), s. 249: https://folklor.az/uploads/library/files/Zaqatala-folklor-ornekleri1768309346.pdf#page=249'
+sourceNote: '«Zaqatala folklor örnəkləri» I (toplayıb tərtib edən Z. Mənsimova; Bakı, Sabah, 2017), s. 249–250: https://folklor.az/uploads/library/files/Zaqatala-folklor-ornekleri1768309346.pdf#page=249'
 status: DRAFT
 ---
 Ay alim qardaşım, vaxtını aldım,
