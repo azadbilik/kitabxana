@@ -37,8 +37,8 @@ The deploy job logs in to GHCR with the job's own token, so the server keeps no 
 On the server, in `/opt/irs-az`:
 - `.env`: from [.env.example](.env.example), plus the reader sign-in keys (`MAIL_API_KEY`, `MAIL_FROM`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`) and `INDEXNOW_KEY`.
 - `cloudflared/`: the tunnel's credentials JSON (from `~/.cloudflared/` on the machine that ran `cloudflared tunnel login`) and a `config.yml` like the laptop's, with `service: http://caddy:80`. Files must be readable by uid 65532.
-- `scans/`: the scanned books, `<key>.pdf` at the top level (`anl-`, `halle-`, `kxn-`, `preslib-`, `turuz-`): `rsync -a --exclude='*/' ~/kitabxana-scans/ deploy@<host>:/opt/irs-az/scans/` (subfolders hold the same books under their downloaded names).
-- Scans in R2 instead of on the server's disk: a private bucket, `SCANS_R2_BUCKET`, `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` in the server's `.env` (a read-only key for that bucket). Books are uploaded from the laptop with `node scripts/scans-upload.mjs <key>…` (its own key, which may write, in `deploy/tunnel/.env`); the script also writes the bucket's `index.json`, which is what the API goes by. A book in `scans/` is used before the bucket's. The API keeps opened books in the container, up to `SCANS_CACHE_MB` (2048).
+- `scans/`: empty since 2027-01-01, when every scanned book moved to R2 (below). A `<key>.pdf` put here (`anl-`, `halle-`, `kxn-`, `preslib-`, `turuz-`) is still served, and before the bucket's copy.
+- Scans are in R2, not on the server's disk: a private bucket, `SCANS_R2_BUCKET`, `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` in the server's `.env` (a read-only key for that bucket). Books are uploaded from the laptop with `node scripts/scans-upload.mjs <key>…` (its own key, which may write, in `deploy/tunnel/.env`); the script also writes the bucket's `index.json`, which is what the API goes by. A book in `scans/` is used before the bucket's. The API keeps opened books in the container, up to `SCANS_CACHE_MB` (2048).
 
 ### 4. First deploy
 
